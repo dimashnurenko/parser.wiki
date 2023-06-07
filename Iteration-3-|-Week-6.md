@@ -1,0 +1,3 @@
+|ID|Date raised|Risk description|Likelihood of the risk occurring|Impact if the risk occurs|Severity|Owner|Mitigating action|Status|Useful resources|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|1|[05-26-2023]|Code and data written by oneself are easily stolen|high|high|high|Young|Review the code and debug it to confirm that it is our own code, collect evidence and send it to someone who can help us defend our rights|open||
